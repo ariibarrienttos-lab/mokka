@@ -1,0 +1,1434 @@
+<!doctype html>
+<html lang="es-CL">
+  <head><base href="/"><meta name="api-mokka" content="/api/pedidos">
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>M★kka · Dioramas 3D personalizados</title>
+    <meta
+      name="description"
+      content="Dioramas A5 en relieve 3D hechos a mano en Chile. Personaliza tu foto o elige un diseño y recibe dos stickers de regalo."
+    />
+    <meta property="og:title" content="M★kka · Dioramas 3D personalizados" />
+    <meta
+      property="og:description"
+      content="Dioramas A5 en relieve 3D hechos a mano en Chile. Personaliza tu foto o elige un diseño y recibe dos stickers de regalo."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="M★kka · Dioramas 3D personalizados" />
+    <meta
+      name="twitter:description"
+      content="Dioramas A5 en relieve 3D hechos a mano en Chile. Personaliza tu foto o elige un diseño y recibe dos stickers de regalo."
+    />
+    <meta name="theme-color" content="#070709" />
+    <link rel="icon" href="img/favicon.svg" />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="envoltura">
+        <a class="marca" aria-label="M★kka · Inicio" href="#/">
+          <img alt="M★kka" src="img/logo-mokka.png" width="145" height="51" />
+        </a>
+        <nav aria-label="Navegación principal">
+          <a href="#/">Inicio</a>
+          <a href="#/catalogo">Catálogo</a>
+          <a href="#/kits">Kits y Packs</a>
+          <a href="#/personalizar">Personalizar 3D</a>
+          <a href="#envios-faq">Envíos y FAQ</a>
+        </nav>
+        <div class="utiles">
+          <button class="bolsa">
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-shopping-bag" />
+            </svg>
+            <span>Carrito</span>
+            <b>0</b>
+          </button>
+          <button
+            class="hamburguesa"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-menu" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <button class="fondoMenu" aria-label="Ocultar menú" hidden></button>
+    <main class="inicio">
+      <section class="hero">
+        <div class="envoltura">
+          <div class="mensaje">
+            <div class="origen">
+              <svg viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M24 0C26 19 29 22 48 24 29 26 26 29 24 48 22 29 19 26 0 24 19 22 22 19 24 0Z"
+                ></path>
+              </svg>
+              DIORAMAS ARTESANALES · CHILE
+            </div>
+            <h1>
+              Tu mundo en
+              <br />
+              <em>relieve 3D</em>
+              <svg viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M24 0C26 19 29 22 48 24 29 26 26 29 24 48 22 29 19 26 0 24 19 22 22 19 24 0Z"
+                ></path>
+              </svg>
+            </h1>
+            <p>
+              Convierte tus fotos, bandas favoritas, anime y recuerdos en
+              dioramas A5 con relieve artesanal de 4 mm, kits coleccionables,
+              cartas y stickers laminados hechos a mano en Chile.
+            </p>
+            <div class="llamadas">
+              <a class="primario" href="#/personalizar">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-box" />
+                </svg>
+                Personalizar diorama 3D
+              </a>
+              <a class="secundario" href="#/kits">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-package-open" />
+                </svg>
+                Ver Kits y Packs
+              </a>
+            </div>
+            <div class="regalo">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-gift" />
+              </svg>
+              2 stickers de regalo con cada diorama · Kits de Bandas y Anime
+            </div>
+          </div>
+          <div class="exhibicion">
+            <div class="telon"></div>
+            <section
+              class="escena compacta"
+              aria-label="Visor interactivo del diorama"
+            >
+              <canvas
+                aria-label="Arrastra para girar la pieza, usa dos dedos o la rueda para ajustar el zoom"
+              ></canvas>
+              <div class="cargando">Preparando el diorama…</div>
+            </section>
+            <div class="giro">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-rotate3d lucide-rotate-3d"
+                aria-hidden="true"
+              >
+                <path d="m15.194 13.707 3.814 1.86-1.86 3.814"></path>
+                <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796"></path>
+                <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071"></path>
+              </svg>
+              Arrastra para girar
+            </div>
+            <a class="obraHero" href="#/catalogo/luna">
+              <span>
+                <strong>Luna de sakura</strong>
+                <small>Anime · $8.900 CLP</small>
+              </span>
+              <span class="verDiseño">
+                Ver diseño
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-arrow-right" />
+                </svg>
+              </span>
+            </a>
+            <div class="carrusel">
+              <button aria-label="Diseño anterior">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-chevron-left" />
+                </svg>
+              </button>
+              <button aria-label="Diseño siguiente">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-chevron-right" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="como envoltura">
+        <h2 class="titulo">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
+            <path
+              d="M24 0C26 19 29 22 48 24 29 26 26 29 24 48 22 29 19 26 0 24 19 22 22 19 24 0Z"
+            ></path>
+          </svg>
+          Cómo funciona
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="currentColor">
+            <path
+              d="M24 0C26 19 29 22 48 24 29 26 26 29 24 48 22 29 19 26 0 24 19 22 22 19 24 0Z"
+            ></path>
+          </svg>
+        </h2>
+        <div class="pasosInicio">
+          <article>
+            <div class="medallon">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-image-plus" />
+              </svg>
+              <b>1</b>
+            </div>
+            <div>
+              <h3>Elige tu diseño</h3>
+              <p>Explora el catálogo o sube tu propia foto.</p>
+            </div>
+          </article>
+          <article>
+            <div class="medallon">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-layers" />
+              </svg>
+              <b>2</b>
+            </div>
+            <div>
+              <h3>Le damos relieve</h3>
+              <p>Montamos las capas a mano para crear 4 mm de relieve.</p>
+            </div>
+          </article>
+          <article>
+            <div class="medallon">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-package-open" />
+              </svg>
+              <b>3</b>
+            </div>
+            <div>
+              <h3>Recibe tu diorama</h3>
+              <p>
+                Recibe tu pieza A5 con dos soportes y dos stickers de regalo.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="envoltura seleccion">
+        <div class="entre">
+          <h2 class="titulo">Kits, Cartas y Packs Personalizables</h2>
+          <a href="#/kits">
+            Ver todos los kits
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-arrow-right" />
+            </svg>
+          </a>
+        </div>
+        <div class="grilla grillaKits"></div>
+      </section>
+      <section class="envoltura seleccion">
+        <div class="entre">
+          <h2 class="titulo">Dioramas 3D destacados</h2>
+          <a href="#/catalogo">
+            Ver catálogo completo
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-arrow-right" />
+            </svg>
+          </a>
+        </div>
+        <div class="grilla grillaDioramas"></div>
+      </section>
+      <section class="envoltura faq" id="envios-faq">
+        <div>
+          <h2 class="titulo">Envíos y preguntas frecuentes</h2>
+          <p>
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-ruler" />
+            </svg>
+            A5 · 14,8 × 21 cm · Vertical u horizontal
+          </p>
+          <p>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-clock3 lucide-clock-3"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6h4"></path>
+            </svg>
+            Producción en 2 a 4 días hábiles
+          </p>
+          <p>
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-truck" />
+            </svg>
+            Un despacho por pedido
+          </p>
+          <div class="tarifas"></div>
+        </div>
+        <div>
+          <details>
+            <summary>
+              ¿Puedo usar cualquier foto o ilustración?
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-plus" />
+              </svg>
+            </summary>
+            <p>
+              Sí. Elige una imagen que tengas autorización para reproducir.
+              Aceptamos JPG, PNG y WEBP de hasta 12 MB. Para imprimir con más
+              detalle, recomendamos al menos 1748 × 2480 píxeles en vertical o
+              las medidas invertidas en horizontal.
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Necesito recortar mi foto?
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-plus" />
+              </svg>
+            </summary>
+            <p>
+              No. En «Solo sube tu foto» puedes ajustar el encuadre. Cuéntanos
+              en los comentarios qué parte quieres destacar y prepararemos el
+              relieve a mano. Si ya tienes un PNG transparente y un fondo, elige
+              «Ajuste manual».
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Cómo se sostiene el diorama?
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-plus" />
+              </svg>
+            </summary>
+            <p>
+              Cada pieza incluye dos soportes ranurados de cartón piedra negro.
+              Encájalos en el borde inferior sobre una superficie plana. Para
+              cuidar el laminado, usa un paño suave y seco.
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Cómo se entrega mi pedido?
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-plus" />
+              </svg>
+            </summary>
+            <p>
+              Los retiros y las entregas en Metro incluyen bolsa de regalo
+              protectora y soportes aparte. Los envíos por CorreosChile o Blue
+              Express van en caja rígida microcorrugada con burbuja. En Arica,
+              Aysén, Magallanes e islas coordinamos el envío por pagar.
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Cuándo empieza la producción?
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-plus" />
+              </svg>
+            </summary>
+            <p>
+              La fabricación comienza al confirmar tu transferencia y tarda de 2
+              a 4 días hábiles. El tiempo de despacho se suma a ese plazo. Para
+              las entregas en Metro se exige el pago completo por adelantado.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="envoltura">
+        <a class="marca" aria-label="M★kka · Inicio" href="#/">
+          <img alt="M★kka" src="img/logo-mokka.png" width="145" height="51" />
+        </a>
+        <div class="atajos">
+          <a href="#/">Inicio</a>
+          <a href="#/catalogo">Catálogo</a>
+          <a href="#/kits">Kits y Packs</a>
+          <a href="#/personalizar">Personalizar 3D</a>
+          <a href="#envios-faq">Envíos y FAQ</a>
+          <a href="#/admin" class="enlaceAdmin">Panel Admin</a>
+        </div>
+        <div class="redes">
+          <button>
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-camera" />
+            </svg>
+            Instagram
+          </button>
+          <button>
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-message-circle" />
+            </svg>
+            WhatsApp
+          </button>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-label="Contacto">
+      <button class="cerrar" aria-label="Cerrar">
+        <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+          <use href="#i-x" />
+        </svg>
+      </button>
+      <h2>
+        M★kka en
+        <span></span>
+      </h2>
+      <p>
+        Este canal todavía no está habilitado. Puedes consultar las opciones de
+        envío, los plazos y el cuidado de las piezas aquí.
+      </p>
+      <a class="primario" href="#envios-faq">Ver preguntas frecuentes</a>
+    </dialog>
+    <dialog class="drawer" aria-label="Tu carrito">
+      <div>
+        <div class="drawerTop">
+          <h2>
+            Tu carrito
+            <small>(0)</small>
+          </h2>
+          <button aria-label="Cerrar carrito">
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-x" />
+            </svg>
+          </button>
+        </div>
+        <p role="status" hidden></p>
+        <div class="items">
+          <div class="vacio">
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-shopping-bag" />
+            </svg>
+            <h2>Tu carrito está vacío</h2>
+            <p>Elige una obra o crea una con tu foto.</p>
+            <a class="primario" href="#/catalogo">
+              Explorar catálogo
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-chevron-right" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="drawerPie">
+          <div>
+            Subtotal
+            <strong></strong>
+          </div>
+          <p class="stickersResumen" hidden></p>
+          <p>Un solo despacho para todo tu pedido.</p>
+          <a class="primario" href="#/checkout">Ir a Entrega y Pago →</a>
+          <button>Seguir comprando</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="confirmacion" aria-label="Pedido confirmado"></dialog>
+    <noscript>
+      Activa JavaScript para personalizar tu diorama y utilizar el carrito.
+    </noscript>
+    <!-- Vistas que js/tienda.js monta al navegar -->
+    <template id="vista-catalogo">
+      <main class="envoltura catalogo">
+        <div class="intro">
+          <h1>Catálogo M★kka · Dioramas y Kits</h1>
+          <p>
+            Dioramas 3D A5, kits temáticos de bandas y anime, cartas
+            coleccionables y stickers personalizados hechos a mano.
+          </p>
+          <div class="monto">
+            <span>Dioramas desde</span>
+            $8.900 CLP ·
+            <span>Kits y Packs desde</span>
+            $4.500 CLP
+          </div>
+        </div>
+        <div class="filtrosTipo" aria-label="Filtrar por tipo de producto">
+          <button aria-pressed="true" data-tipo="todos">Todo</button>
+          <button aria-pressed="false" data-tipo="diorama">Dioramas 3D</button>
+          <button aria-pressed="false" data-tipo="kits-all">Kits y Packs</button>
+          <button aria-pressed="false" data-tipo="carta">Cartas</button>
+          <button aria-pressed="false" data-tipo="stickers">Stickers</button>
+        </div>
+        <div class="barraCatalogo">
+          <div class="filtros" aria-label="Filtrar por categoría">
+            <button aria-pressed="true" data-cat="Todos">Todos</button>
+            <button aria-pressed="false" data-cat="Bandas">Bandas</button>
+            <button aria-pressed="false" data-cat="Anime">Anime</button>
+            <button aria-pressed="false" data-cat="Música">Música</button>
+            <button aria-pressed="false" data-cat="Arte">Arte</button>
+            <button aria-pressed="false" data-cat="Regalos">Regalos</button>
+            <button aria-pressed="false" data-cat="Personalizado">Personalizado</button>
+          </div>
+          <label class="buscador">
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-search" />
+            </svg>
+            <input
+              type="search"
+              placeholder="Buscar diseño o temática…"
+              aria-label="Buscar diseño en el catálogo"
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              class="limpiarBusqueda"
+              aria-label="Limpiar búsqueda"
+              hidden
+            >
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-x" />
+              </svg>
+            </button>
+          </label>
+        </div>
+        <div class="grilla"></div>
+        <div class="sinResultados" hidden>
+          <p></p>
+          <button type="button" class="secundario">Ver todos los diseños</button>
+        </div>
+        <a class="invitacion" href="#/personalizar">
+          <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#i-box" />
+          </svg>
+          <span>¿Quieres uno con tu propia foto?</span>
+          Personalízalo en 3D
+          <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#i-arrow-right" />
+          </svg>
+        </a>
+      </main>
+    </template>
+    <template id="vista-ficha">
+      <main class="envoltura detalle">
+        <div class="migas">
+          <a href="#/">Inicio</a>
+          /
+          <a href="#/catalogo">Catálogo</a>
+          /
+          <span></span>
+        </div>
+        <div class="ficha">
+          <section
+            class="escena fichaVisor"
+            aria-label="Visor interactivo del diorama"
+          >
+            <div class="piso"></div>
+            <div class="grano"></div>
+            <button class="redondo ampliar" aria-label="Ampliar vista">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-maximize" />
+              </svg>
+            </button>
+            <canvas
+              aria-label="Arrastra para girar la pieza, usa dos dedos o la rueda para ajustar el zoom"
+            ></canvas>
+            <div class="cargando">Preparando el diorama…</div>
+            <div class="zoom">
+              <button aria-label="Acercar">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-zoom-in" />
+                </svg>
+              </button>
+              <button aria-label="Alejar">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-zoom-out" />
+                </svg>
+              </button>
+              <button title="Restablecer vista" aria-label="Restablecer vista">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-rotate-ccw" />
+                </svg>
+              </button>
+            </div>
+            <div class="inferior">
+              <div class="ayudagira">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-rotate3d lucide-rotate-3d"
+                  aria-hidden="true"
+                >
+                  <path d="m15.194 13.707 3.814 1.86-1.86 3.814"></path>
+                  <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796"></path>
+                  <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071"></path>
+                </svg>
+                Arrastra para girar
+                <span>·</span>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-mouse" />
+                </svg>
+                Desplaza para acercar
+              </div>
+              <div class="camaras">
+                <button aria-pressed="false" aria-label="Frontal">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.55"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <g>
+                      <rect
+                        x="5.5"
+                        y="3"
+                        width="13"
+                        height="18"
+                        rx="1.4"
+                      ></rect>
+                    </g>
+                  </svg>
+                  <span>Frontal</span>
+                </button>
+                <button aria-pressed="true" aria-label="3/4 Izquierdo">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.55"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <g><path d="M5 3l14 3v12L5 21z M8 4v16"></path></g>
+                  </svg>
+                  <span>3/4 Izquierdo</span>
+                </button>
+                <button aria-pressed="false" aria-label="3/4 Derecho">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.55"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <g transform="translate(24 0) scale(-1 1)">
+                      <path d="M5 3l14 3v12L5 21z M8 4v16"></path>
+                    </g>
+                  </svg>
+                  <span>3/4 Derecho</span>
+                </button>
+                <button aria-pressed="false" aria-label="Perfil 3D">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.55"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <g><path d="M9 3v18 M15 3v18"></path></g>
+                  </svg>
+                  <span>Perfil 3D</span>
+                </button>
+              </div>
+            </div>
+            <div aria-live="polite" class="nombreVista"></div>
+          </section>
+          <section>
+            <span class="badge"></span>
+            <h1></h1>
+            <p class="formato">Formato A5 · 14,8 × 21 cm · Vertical</p>
+            <div class="monto">
+              $8.900
+              <span>CLP</span>
+              <del>$10.000</del>
+              <span class="badge">Lanzamiento</span>
+            </div>
+            <div class="regalo">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-gift" />
+              </svg>
+              Incluye 2 stickers laminados de regalo de esta temática
+            </div>
+            <p class="descripcion"></p>
+            <ul>
+              <li>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-check" />
+                </svg>
+                Cartón piedra negro de 2 mm
+              </li>
+              <li>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-check" />
+                </svg>
+                Relieve de 4 mm y borde blanco de 0,8 mm
+              </li>
+              <li>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-check" />
+                </svg>
+                Laminado en frío satinado
+              </li>
+              <li>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-check" />
+                </svg>
+                Dos soportes de base incluidos
+              </li>
+            </ul>
+            <div class="personalizacionProducto" hidden>
+              <h2>Personaliza este producto (opcional)</h2>
+              <p>
+                Sube hasta 3 fotos o ilustraciones (tu banda, anime, portada o
+                recuerdo). Se guardan junto a tu pedido para fabricarlo a mano.
+              </p>
+              <label class="dropKit">
+                <input
+                  type="file"
+                  class="inputFotosKit"
+                  accept="image/jpeg,image/png,image/webp"
+                  multiple
+                />
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-cloud-upload" />
+                </svg>
+                <span>
+                  Subir imágenes para este pack
+                  <small>JPG, PNG o WEBP · hasta 3 archivos</small>
+                </span>
+              </label>
+              <div class="previasKit"></div>
+              <p class="error avisoFotoKit" role="alert" hidden></p>
+              <label class="campo completo">
+                Indicación de temática o banda (opcional)
+                <textarea
+                  class="notaKit"
+                  rows="2"
+                  maxlength="300"
+                  placeholder="Ej. Banda Arctic Monkeys, estilo oscuro + nombre en la carta"
+                ></textarea>
+              </label>
+            </div>
+            <div class="unidades">
+              Cantidad
+              <div class="cantidad">
+                <button
+                  type="button"
+                  aria-label="Disminuir cantidad"
+                  disabled=""
+                >
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-minus" />
+                  </svg>
+                </button>
+                <output>1</output>
+                <button type="button" aria-label="Aumentar cantidad">
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-plus" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <button class="primario" disabled="">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-shopping-bag" />
+              </svg>
+              Agregar al carrito
+            </button>
+            <button class="secundario" disabled="">Comprar ahora</button>
+            <p role="alert" class="error" hidden></p>
+            <div class="confianzaFicha">
+              <span>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-clock" />
+                </svg>
+                Fabricación 2 a 4 días hábiles
+              </span>
+              <span>
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-truck" />
+                </svg>
+                Retiro gratis en Santiago Centro · Envíos a todo Chile
+              </span>
+            </div>
+          </section>
+        </div>
+        <h2 class="titulo">También te puede interesar</h2>
+        <div class="grilla tres"></div>
+        <a class="invitacion" href="#/personalizar">
+          <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#i-box" />
+          </svg>
+          <span>¿Quieres uno con tu propia foto?</span>
+          Personalízalo en 3D
+          <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#i-arrow-right" />
+          </svg>
+        </a>
+      </main>
+    </template>
+    <template id="vista-personalizar">
+      <main class="taller">
+        <section
+          class="escena configurador"
+          aria-label="Visor interactivo del diorama"
+        >
+          <div class="piso"></div>
+          <div class="grano"></div>
+          <div class="superior">
+            <div class="switch">
+              <button aria-pressed="true">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-box" />
+                </svg>
+                <span>
+                  Ejemplo 3D
+                  <span class="largo">en relieve</span>
+                </span>
+              </button>
+              <button aria-pressed="false">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-image" />
+                </svg>
+                <span>Mi foto en A5</span>
+              </button>
+            </div>
+          </div>
+          <button class="redondo ampliar" aria-label="Ampliar vista">
+            <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#i-maximize" />
+            </svg>
+          </button>
+          <canvas
+            aria-label="Arrastra para girar la pieza, usa dos dedos o la rueda para ajustar el zoom"
+          ></canvas>
+          <div class="cargando">Preparando el diorama…</div>
+          <div class="zoom">
+            <button aria-label="Acercar">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-zoom-in" />
+              </svg>
+            </button>
+            <button aria-label="Alejar">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-zoom-out" />
+              </svg>
+            </button>
+            <button title="Restablecer vista" aria-label="Restablecer vista">
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-rotate-ccw" />
+              </svg>
+            </button>
+          </div>
+          <div class="inferior">
+            <div class="ayudagira">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-rotate3d lucide-rotate-3d"
+                aria-hidden="true"
+              >
+                <path d="m15.194 13.707 3.814 1.86-1.86 3.814"></path>
+                <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796"></path>
+                <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071"></path>
+              </svg>
+              Arrastra para girar
+              <span>·</span>
+              <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#i-mouse" />
+              </svg>
+              Desplaza para acercar
+            </div>
+            <div class="camaras">
+              <button aria-pressed="false" aria-label="Frontal">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.55"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <g>
+                    <rect x="5.5" y="3" width="13" height="18" rx="1.4"></rect>
+                  </g>
+                </svg>
+                <span>Frontal</span>
+              </button>
+              <button aria-pressed="true" aria-label="3/4 Izquierdo">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.55"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <g><path d="M5 3l14 3v12L5 21z M8 4v16"></path></g>
+                </svg>
+                <span>3/4 Izquierdo</span>
+              </button>
+              <button aria-pressed="false" aria-label="3/4 Derecho">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.55"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <g transform="translate(24 0) scale(-1 1)">
+                    <path d="M5 3l14 3v12L5 21z M8 4v16"></path>
+                  </g>
+                </svg>
+                <span>3/4 Derecho</span>
+              </button>
+              <button aria-pressed="false" aria-label="Perfil 3D">
+                <svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.55"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <g><path d="M9 3v18 M15 3v18"></path></g>
+                </svg>
+                <span>Perfil 3D</span>
+              </button>
+            </div>
+          </div>
+          <div aria-live="polite" class="nombreVista"></div>
+        </section>
+        <aside class="panel">
+          <div class="contenido">
+            <section class="producto">
+              <h1>
+                Personaliza tu diorama
+                <span>A5</span>
+              </h1>
+              <div class="precio">
+                <strong>$10.900</strong>
+                <span>CLP</span>
+                <del>$12.900</del>
+                <span class="badge">Lanzamiento</span>
+              </div>
+              <div class="regalo">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-gift" />
+                </svg>
+                Incluye 2 stickers de regalo de tu diseño
+              </div>
+            </section>
+            <section>
+              <h2>Orientación</h2>
+              <div class="orientaciones">
+                <button aria-pressed="true">
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-rectangle-vertical" />
+                  </svg>
+                  <span>
+                    Vertical
+                    <small>14,8 × 21 cm</small>
+                  </span>
+                  <i>
+                    <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#i-check" />
+                    </svg>
+                  </i>
+                </button>
+                <button aria-pressed="false">
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-rectangle-horizontal" />
+                  </svg>
+                  <span>
+                    Horizontal
+                    <small>21 × 14,8 cm</small>
+                  </span>
+                  <i></i>
+                </button>
+              </div>
+              <p class="nota">
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-info" />
+                </svg>
+                Tu imagen se adapta al tamaño real A5 de 14,8 × 21 cm.
+              </p>
+            </section>
+            <section class="personaliza">
+              <h2>Personalización</h2>
+              <div class="tabs">
+                <button aria-pressed="true">
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-image" />
+                  </svg>
+                  Solo sube tu foto
+                </button>
+                <button aria-pressed="false">
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-layers" />
+                  </svg>
+                  Ajuste manual
+                </button>
+              </div>
+              <section id="foto"></section>
+              <div id="encuadre" class="ajuste recuadre" hidden></div>
+              <section class="manual" hidden>
+                <p>
+                  Usa un fondo completo y un PNG transparente. Solo puedes mover
+                  el recorte.
+                </p>
+                <div id="fondo"></div>
+                <div id="frente"></div>
+                <button class="secundario" id="ejemplo">
+                  Cargar ejemplo de 2 capas
+                </button>
+                <div class="ajuste" id="ajustes" hidden></div>
+              </section>
+              <details class="proceso" open="">
+                <summary>
+                  Cómo transformamos tu foto
+                  <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="#i-chevron-down" />
+                  </svg>
+                </summary>
+                <div class="pasos">
+                  <div>
+                    <div class="muestra muestra0">
+                      <img src="img/demo/fondo.webp" alt="Fondo limpio" />
+                    </div>
+                    <span>Fondo limpio</span>
+                    <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#i-chevron-right" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="muestra muestra1">
+                      <img src="img/demo/recorte.webp" alt="Recorte PNG" />
+                    </div>
+                    <span>Recorte PNG</span>
+                    <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#i-chevron-right" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="muestra muestra2">
+                      <img src="img/demo/pieza.webp" alt="Relieve 3D" />
+                    </div>
+                    <span>Relieve 3D</span>
+                  </div>
+                </div>
+                <p>
+                  No necesitas recortar nada. Nuestro equipo separa el fondo,
+                  limpia los bordes y prepara el relieve de 4 mm a mano antes de
+                  fabricar.
+                </p>
+              </details>
+            </section>
+          </div>
+          <div class="piepanel">
+            <div role="alert" class="error" hidden></div>
+            <div class="comprarPersonal">
+              <button class="primario" disabled="">Preparando…</button>
+              <button disabled="">
+                Ir directo a pagar
+                <svg class="lucide" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#i-arrow-right" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </template>
+    <template id="vista-checkout">
+      <main class="checkout">
+        <section class="resumen">
+          <button type="button" class="volver">‹ Editar carrito</button>
+          <h1>Resumen del pedido</h1>
+          <div id="lineas"></div>
+          <div class="regalo"></div>
+          <p class="plazo">
+            Producción artesanal de 2 a 4 días hábiles desde la confirmación del
+            pago, más el tiempo de despacho.
+          </p>
+          <div class="cuenta" aria-live="polite"></div>
+        </section>
+        <form novalidate>
+          <h1>Entrega y pago</h1>
+          <p class="prueba" hidden></p>
+          <fieldset>
+            <legend>Elige tu entrega</legend>
+            <div id="envios"></div>
+            <div id="estaciones"></div>
+            <h2>Datos de contacto</h2>
+            <div class="campos" id="contacto"></div>
+            <div id="despacho" hidden>
+              <h2>Datos de despacho</h2>
+              <div class="campos"></div>
+            </div>
+            <div id="comentarios"></div>
+            <h2>Método de pago</h2>
+            <div id="pagos"></div>
+            <div id="detallePago"></div>
+          </fieldset>
+          <p role="alert" hidden class="error"></p>
+          <p class="carritoAviso"></p>
+          <p class="totalmovil">
+            Total a pagar
+            <strong></strong>
+          </p>
+          <button class="primario" type="submit">
+            Confirmar pedido y continuar al pago
+          </button>
+        </form>
+      </main>
+    </template>
+    <template id="vista-admin">
+      <main class="adminPanel"></main>
+    </template>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      width="0"
+      height="0"
+      style="position: absolute"
+    >
+      <defs>
+        <symbol id="i-scan" viewBox="0 0 24 24">
+          <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+          <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+          <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+          <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+        </symbol>
+        <symbol id="i-train-front" viewBox="0 0 24 24">
+          <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"></path>
+          <path d="m9 15-1-1"></path>
+          <path d="m15 15 1-1"></path>
+          <path
+            d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"
+          ></path>
+          <path d="m8 19-2 3"></path>
+          <path d="m16 19 2 3"></path>
+        </symbol>
+        <symbol id="i-house" viewBox="0 0 24 24">
+          <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+          <path
+            d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+          ></path>
+        </symbol>
+        <symbol id="i-minimize" viewBox="0 0 24 24">
+          <path d="M8 3v3a2 2 0 0 1-2 2H3"></path>
+          <path d="M21 8h-3a2 2 0 0 1-2-2V3"></path>
+          <path d="M3 16h3a2 2 0 0 1 2 2v3"></path>
+          <path d="M16 21v-3a2 2 0 0 1 2-2h3"></path>
+        </symbol>
+        <symbol id="i-circle-alert" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" x2="12" y1="8" y2="12"></line>
+          <line x1="12" x2="12.01" y1="16" y2="16"></line>
+        </symbol>
+        <symbol id="i-package" viewBox="0 0 24 24">
+          <path
+            d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+          ></path>
+          <path d="M12 22V12"></path>
+          <polyline points="3.29 7 12 12 20.71 7"></polyline>
+          <path d="m7.5 4.27 9 5.15"></path>
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+          <path d="M12 15V3"></path>
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <path d="m7 10 5 5 5-5"></path>
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path
+            d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+          ></path>
+          <path
+            d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+          ></path>
+          <path
+            d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+          ></path>
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="M20 6 9 17l-5-5"></path>
+        </symbol>
+        <symbol id="i-gift" viewBox="0 0 24 24">
+          <path d="M12 7v14"></path>
+          <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path>
+          <path
+            d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"
+          ></path>
+          <rect x="3" y="7" width="18" height="4" rx="1"></rect>
+        </symbol>
+        <symbol id="i-truck" viewBox="0 0 24 24">
+          <path
+            d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"
+          ></path>
+          <path d="M15 18H9"></path>
+          <path
+            d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"
+          ></path>
+          <circle cx="17" cy="18" r="2"></circle>
+          <circle cx="7" cy="18" r="2"></circle>
+        </symbol>
+        <symbol id="i-image" viewBox="0 0 24 24">
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect>
+          <circle cx="9" cy="9" r="2"></circle>
+          <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+        </symbol>
+        <symbol id="i-cloud-upload" viewBox="0 0 24 24">
+          <path d="M12 13v8"></path>
+          <path
+            d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"
+          ></path>
+          <path d="m8 17 4-4 4 4"></path>
+        </symbol>
+        <symbol id="i-zoom-in" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+          <line x1="11" x2="11" y1="8" y2="14"></line>
+          <line x1="8" x2="14" y1="11" y2="11"></line>
+        </symbol>
+        <symbol id="i-zoom-out" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+          <line x1="8" x2="14" y1="11" y2="11"></line>
+        </symbol>
+        <symbol id="i-shopping-bag" viewBox="0 0 24 24">
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+          <path d="M3.103 6.034h17.794"></path>
+          <path
+            d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"
+          ></path>
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+          <path d="M4 5h16"></path>
+          <path d="M4 12h16"></path>
+          <path d="M4 19h16"></path>
+        </symbol>
+        <symbol id="i-box" viewBox="0 0 24 24">
+          <path
+            d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
+          ></path>
+          <path d="m3.3 7 8.7 5 8.7-5"></path>
+          <path d="M12 22V12"></path>
+        </symbol>
+        <symbol id="i-layout-grid" viewBox="0 0 24 24">
+          <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+          <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+          <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+          <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+        </symbol>
+        <symbol id="i-chevron-left" viewBox="0 0 24 24">
+          <path d="m15 18-6-6 6-6"></path>
+        </symbol>
+        <symbol id="i-chevron-right" viewBox="0 0 24 24">
+          <path d="m9 18 6-6-6-6"></path>
+        </symbol>
+        <symbol id="i-image-plus" viewBox="0 0 24 24">
+          <path d="M16 5h6"></path>
+          <path d="M19 2v6"></path>
+          <path
+            d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5"
+          ></path>
+          <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+          <circle cx="9" cy="9" r="2"></circle>
+        </symbol>
+        <symbol id="i-package-open" viewBox="0 0 24 24">
+          <path d="M12 22v-9"></path>
+          <path
+            d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z"
+          ></path>
+          <path
+            d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13"
+          ></path>
+          <path
+            d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z"
+          ></path>
+        </symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </symbol>
+        <symbol id="i-ruler" viewBox="0 0 24 24">
+          <path
+            d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"
+          ></path>
+          <path d="m14.5 12.5 2-2"></path>
+          <path d="m11.5 9.5 2-2"></path>
+          <path d="m8.5 6.5 2-2"></path>
+          <path d="m17.5 15.5 2-2"></path>
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M5 12h14"></path>
+          <path d="M12 5v14"></path>
+        </symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24">
+          <path
+            d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+          ></path>
+          <circle cx="12" cy="13" r="3"></circle>
+        </symbol>
+        <symbol id="i-message-circle" viewBox="0 0 24 24">
+          <path
+            d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+          ></path>
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </symbol>
+        <symbol id="i-maximize" viewBox="0 0 24 24">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3"></path>
+          <path d="M21 8V5a2 2 0 0 0-2-2h-3"></path>
+          <path d="M3 16v3a2 2 0 0 0 2 2h3"></path>
+          <path d="M16 21h3a2 2 0 0 0 2-2v-3"></path>
+        </symbol>
+        <symbol id="i-rotate-ccw" viewBox="0 0 24 24">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+          <path d="M3 3v5h5"></path>
+        </symbol>
+        <symbol id="i-mouse" viewBox="0 0 24 24">
+          <rect x="5" y="2" width="14" height="20" rx="7"></rect>
+          <path d="M12 6v4"></path>
+        </symbol>
+        <symbol id="i-minus" viewBox="0 0 24 24">
+          <path d="M5 12h14"></path>
+        </symbol>
+        <symbol id="i-rectangle-vertical" viewBox="0 0 24 24">
+          <rect width="12" height="20" x="6" y="2" rx="2"></rect>
+        </symbol>
+        <symbol id="i-rectangle-horizontal" viewBox="0 0 24 24">
+          <rect width="20" height="12" x="2" y="6" rx="2"></rect>
+        </symbol>
+        <symbol id="i-info" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 16v-4"></path>
+          <path d="M12 8h.01"></path>
+        </symbol>
+        <symbol id="i-chevron-down" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6"></path>
+        </symbol>
+        <symbol id="i-trash-2" viewBox="0 0 24 24">
+          <path d="M3 6h18"></path>
+          <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+          <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+          <line x1="10" x2="10" y1="11" y2="17"></line>
+          <line x1="14" x2="14" y1="11" y2="17"></line>
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24">
+          <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+        </symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </symbol>
+        <symbol id="i-landmark" viewBox="0 0 24 24">
+          <line x1="3" x2="21" y1="22" y2="22"></line>
+          <line x1="6" x2="6" y1="18" y2="11"></line>
+          <line x1="10" x2="10" y1="18" y2="11"></line>
+          <line x1="14" x2="14" y1="18" y2="11"></line>
+          <line x1="18" x2="18" y1="18" y2="11"></line>
+          <polygon points="12 2 20 7 4 7"></polygon>
+        </symbol>
+        <symbol id="i-qr-code" viewBox="0 0 24 24">
+          <rect width="5" height="5" x="3" y="3" rx="1"></rect>
+          <rect width="5" height="5" x="16" y="3" rx="1"></rect>
+          <rect width="5" height="5" x="3" y="16" rx="1"></rect>
+          <path d="M21 16h-3a2 2 0 0 0-2 2v3"></path>
+          <path d="M21 21v.01"></path>
+          <path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+          <path d="M3 12h.01"></path>
+          <path d="M12 3h.01"></path>
+          <path d="M12 16v.01"></path>
+          <path d="M16 12h1"></path>
+          <path d="M21 12v.01"></path>
+          <path d="M12 21v-1"></path>
+        </symbol>
+        <symbol id="i-credit-card" viewBox="0 0 24 24">
+          <rect width="20" height="14" x="2" y="5" rx="2"></rect>
+          <line x1="2" x2="22" y1="10" y2="10"></line>
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </symbol>
+        <symbol id="i-database" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+          <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+          <path d="M3 12A9 3 0 0 0 21 12"></path>
+        </symbol>
+        <symbol id="i-settings" viewBox="0 0 24 24">
+          <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </symbol>
+      </defs>
+    </svg>
+    <!-- Firebase SDK (CDN ESM) + scripts clásicos en orden de carga -->
+    <script type="module" src="js/firebase.mjs"></script>
+    <script src="js/datos.js"></script>
+    <script src="js/validacion.js"></script>
+    <script src="js/imagenes.js"></script>
+    <script src="js/three.min.js"></script>
+    <script src="js/motor.js"></script>
+    <script src="js/visor.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/personalizar.js"></script>
+    <script src="js/pago.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/tienda.js"></script>
+  </body>
+</html>
