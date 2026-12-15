@@ -1,0 +1,17 @@
+{
+  "name": "mokka-dioramas-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node --check js/firebase.mjs && node --check js/datos.js && node --check js/validacion.js && node --check js/imagenes.js && node --check js/motor.js && node --check js/visor.js && node --check js/carrito.js && node --check js/personalizar.js && node --check js/pago.js && node --check js/admin.js && node --check js/tienda.js && node --test tests/tienda.test.mjs firestore.rules.test.ts",
+    "lint": "npx eslint firestore.rules && node --check server.mjs && node --check js/firebase.mjs && node --check js/datos.js && node --check js/validacion.js && node --check js/imagenes.js && node --check js/motor.js && node --check js/visor.js && node --check js/carrito.js && node --check js/personalizar.js && node --check js/pago.js && node --check js/admin.js && node --check js/tienda.js",
+    "test": "node --test tests/tienda.test.mjs firestore.rules.test.ts"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "^0.0.2",
+    "eslint": "^10.17.0"
+  }
+}
